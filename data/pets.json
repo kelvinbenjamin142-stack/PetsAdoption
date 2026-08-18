@@ -1,0 +1,224 @@
+{
+  "pets": [
+  {
+    "id": 1,
+    "name": "Bella",
+    "type": "Dog",
+    "breed": "Labrador Retriever",
+    "age": "2 years",
+    "gender": "Female",
+    "description": "Friendly and energetic dog, loves kids and outdoor activities.",
+    "image": "https://images.unsplash.com/photo-1517849845537-4d257902454a",
+    "keywords": ["dog", "friendly", "labrador", "family", "playful"]
+  },
+  {
+    "id": 2,
+    "name": "Max",
+    "type": "Dog",
+    "breed": "Golden Retriever",
+    "age": "3 years",
+    "gender": "Male",
+    "description": "Loyal and affectionate companion who enjoys long walks.",
+    "image": "https://images.unsplash.com/photo-1552053831-71594a27632d",
+    "keywords": ["dog", "golden retriever", "loyal", "active"]
+  },
+  {
+    "id": 3,
+    "name": "Luna",
+    "type": "Cat",
+    "breed": "British Shorthair",
+    "age": "1 year",
+    "gender": "Female",
+    "description": "Calm indoor cat with a playful personality.",
+    "image": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131",
+    "keywords": ["cat", "british shorthair", "cute", "indoor"]
+  },
+  {
+    "id": 4,
+    "name": "Charlie",
+    "type": "Dog",
+    "breed": "Beagle",
+    "age": "4 years",
+    "gender": "Male",
+    "description": "Curious and cheerful dog with an excellent sense of smell.",
+    "image": "https://images.unsplash.com/photo-1507146426996-ef05306b995a",
+    "keywords": ["dog", "beagle", "friendly", "curious"]
+  },
+  {
+    "id": 5,
+    "name": "Milo",
+    "type": "Cat",
+    "breed": "Maine Coon",
+    "age": "2 years",
+    "gender": "Male",
+    "description": "Gentle giant who loves attention and cuddles.",
+    "image": "https://images.unsplash.com/photo-1519052537078-e6302a4968d4",
+    "keywords": ["cat", "maine coon", "fluffy", "gentle"]
+  },
+  {
+    "id": 6,
+    "name": "Daisy",
+    "type": "Dog",
+    "breed": "Poodle",
+    "age": "5 years",
+    "gender": "Female",
+    "description": "Highly intelligent dog that enjoys learning tricks.",
+    "image": "https://images.unsplash.com/photo-1518717758536-85ae29035b6d",
+    "keywords": ["dog", "poodle", "smart", "obedient"]
+  },
+  {
+    "id": 7,
+    "name": "Oliver",
+    "type": "Cat",
+    "breed": "Siamese",
+    "age": "3 years",
+    "gender": "Male",
+    "description": "Talkative cat with striking blue eyes.",
+    "image": "https://images.unsplash.com/photo-1543852786-1cf6624b9987",
+    "keywords": ["cat", "siamese", "blue eyes", "playful"]
+  },
+  {
+    "id": 8,
+    "name": "Rocky",
+    "type": "Dog",
+    "breed": "German Shepherd",
+    "age": "4 years",
+    "gender": "Male",
+    "description": "Confident and protective dog, ideal for active families.",
+    "image": "https://images.unsplash.com/photo-1587300003388-59208cc962cb",
+    "keywords": ["dog", "german shepherd", "protective", "smart"]
+  },
+  {
+    "id": 9,
+    "name": "Coco",
+    "type": "Rabbit",
+    "breed": "Holland Lop",
+    "age": "1 year",
+    "gender": "Female",
+    "description": "Sweet rabbit that enjoys fresh vegetables and gentle cuddles.",
+    "image": "https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308",
+    "keywords": ["rabbit", "cute", "lop", "gentle"]
+  },
+  {
+    "id": 10,
+    "name": "Leo",
+    "type": "Dog",
+    "breed": "Siberian Husky",
+    "age": "2 years",
+    "gender": "Male",
+    "description": "Energetic husky with a love for adventure.",
+    "image": "https://images.unsplash.com/photo-1601758228041-f3b2795255f1",
+    "keywords": ["dog", "husky", "energetic", "adventure"]
+  },
+  {
+    "id": 11,
+    "name": "Nala",
+    "type": "Cat",
+    "breed": "Persian",
+    "age": "4 years",
+    "gender": "Female",
+    "description": "Elegant and calm cat with a luxurious coat.",
+    "image": "https://images.unsplash.com/photo-1495360010541-f48722b34f7d",
+    "keywords": ["cat", "persian", "calm", "fluffy"]
+  },
+  {
+    "id": 12,
+    "name": "Buddy",
+    "type": "Dog",
+    "breed": "Border Collie",
+    "age": "3 years",
+    "gender": "Male",
+    "description": "Extremely intelligent dog that loves agility games.",
+    "image": "https://images.unsplash.com/photo-1517423440428-a5a00ad493e8",
+    "keywords": ["dog", "border collie", "smart", "agility"]
+  },
+  {
+    "id": 13,
+    "name": "Ruby",
+    "type": "Dog",
+    "breed": "Cocker Spaniel",
+    "age": "2 years",
+    "gender": "Female",
+    "description": "Affectionate dog with a cheerful personality.",
+    "image": "https://images.unsplash.com/photo-1548199973-03cce0bbc87b",
+    "keywords": ["dog", "spaniel", "friendly", "loving"]
+  },
+  {
+    "id": 14,
+    "name": "Simba",
+    "type": "Cat",
+    "breed": "Bengal",
+    "age": "2 years",
+    "gender": "Male",
+    "description": "Active and adventurous cat with a beautiful spotted coat.",
+    "image": "https://images.unsplash.com/photo-1574158622682-e40e69881006",
+    "keywords": ["cat", "bengal", "active", "spotted"]
+  },
+  {
+    "id": 15,
+    "name": "Snowball",
+    "type": "Rabbit",
+    "breed": "Mini Rex",
+    "age": "8 months",
+    "gender": "Female",
+    "description": "Soft and gentle rabbit perfect for first-time owners.",
+    "image": "https://images.unsplash.com/photo-1591561582301-7ce6588cc286",
+    "keywords": ["rabbit", "mini rex", "soft", "cute"]
+  },
+  {
+    "id": 16,
+    "name": "Oscar",
+    "type": "Bird",
+    "breed": "Cockatiel",
+    "age": "1 year",
+    "gender": "Male",
+    "description": "Friendly bird that enjoys whistling and interacting with people.",
+    "image": "https://images.unsplash.com/photo-1444464666168-49d633b86797",
+    "keywords": ["bird", "cockatiel", "friendly", "pet"]
+  },
+  {
+    "id": 17,
+    "name": "Pepper",
+    "type": "Cat",
+    "breed": "Ragdoll",
+    "age": "3 years",
+    "gender": "Female",
+    "description": "Relaxed and affectionate cat that loves being held.",
+    "image": "https://images.unsplash.com/photo-1533738363-b7f9aef128ce",
+    "keywords": ["cat", "ragdoll", "gentle", "indoor"]
+  },
+  {
+    "id": 18,
+    "name": "Bailey",
+    "type": "Dog",
+    "breed": "French Bulldog",
+    "age": "2 years",
+    "gender": "Female",
+    "description": "Small, playful dog with a lovable personality.",
+    "image": "https://images.unsplash.com/photo-1583337130417-3346a1be7dee",
+    "keywords": ["dog", "french bulldog", "cute", "small"]
+  },
+  {
+    "id": 19,
+    "name": "Chirpy",
+    "type": "Bird",
+    "breed": "Budgerigar",
+    "age": "10 months",
+    "gender": "Male",
+    "description": "Colorful bird that enjoys singing and social interaction.",
+    "image": "https://images.unsplash.com/photo-1522926193341-e9ffd686c60f",
+    "keywords": ["bird", "budgie", "colorful", "social"]
+  },
+  {
+    "id": 20,
+    "name": "Hazel",
+    "type": "Dog",
+    "breed": "Shiba Inu",
+    "age": "3 years",
+    "gender": "Female",
+    "description": "Independent yet affectionate dog with a fox-like appearance.",
+    "image": "https://images.unsplash.com/photo-1544568100-847a948585b9",
+    "keywords": ["dog", "shiba inu", "independent", "adorable"]
+  }
+]
+}
