@@ -4,13 +4,13 @@ import PetCard from '@/components/PetCard';
 import SearchPet from '@/components/SearchPet';
 import FilteredBreed from '@/components/FilteredBreed';
 import { useEffect, useMemo, useState } from "react"
+import { useFilter } from '@/context/FilterContext';
 
 
 const PetsPage = () => {
   const [pets, setPets] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [searchPet, setSearchPet] = useState('');
-  const [breed, setBreed] = useState('All');
+  const { searchPet, setSearchPet, breed, setBreed } = useFilter()
 
 
   const filtered = useMemo(() => {
@@ -19,7 +19,7 @@ const PetsPage = () => {
         .toLowerCase()
         .includes(searchPet.toLowerCase())
 
-      const matchBreed = breed == 'All' || pet.breed == breed;
+      const matchBreed = breed == 'All' || pet.breed == breed || pet.type
 
       return matchSearchPet && matchBreed
 

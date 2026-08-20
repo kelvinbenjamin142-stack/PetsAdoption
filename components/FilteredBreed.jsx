@@ -2,7 +2,7 @@
 
 const FilteredBreed = ({ breed, setBreed }) => {
   return (
-    <div className="flex items-center gap-2 p-4 flex-col sm:flex-row">
+    <div className="flex items-center gap-2 p-4 flex-col sm:flex-row ">
       <h1>Filtered Breed</h1>
       <select
         value={breed}

@@ -5,11 +5,11 @@ import Hero from "@/components/Hero";
 
 const Home = () => {
   return (
-    <div>
+    <div className="">
       <Hero/>
       <Ctalist/>
       <Aboutus/>
-      <Footer/>
+      
     </div>
   )
 }

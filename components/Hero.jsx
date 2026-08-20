@@ -12,7 +12,7 @@ const Hero = () => {
           <h1 className="font-bold text-6xl text-white">Find Your <br />New Best Friend</h1>
           <p className="mt-2 text-xl text-amber-50">Help us give these animal a forever home</p>
         </div>
-        <Link className="text-white bg-amber-950 py-3  px-8 rounded-2xl inline-block" href={"/adopt"}>Adopt</Link>
+        <Link className="text-white bg-amber-950 py-3  px-8 rounded-2xl inline-block" href={"/pets"}>Adopt</Link>
       </div>
       <div className=" ">
         <Image

@@ -21,18 +21,18 @@ const Ctacard = () => {
                         alt="Happy dog looking over a ledge"
                         width={"400"}
                         height={"400"}
-                        // className="object-contain w-full h-full align-bottom"
-                        
+                    // className="object-contain w-full h-full align-bottom"
+
                     />
                 </div>
 
 
                 <div className="relative text-right z-10 pr-2 flex flex-col text-white">
                     <h2 className="text-4xl font-extrabold tracking-wide mb-6 leading-tight">
-                        Adopt a <br/> dog
+                        Adopt a <br /> dog
                     </h2>
                     <a
-                        href="#meet-dogs"
+                        href={"/pets"}
                         className="text-lg font-medium underline underline-offset-8 hover:text-gray-200 transition-colors"
                     >
                         Meet our Dogs
@@ -43,7 +43,7 @@ const Ctacard = () => {
 
             <div className="relative flex items-center justify-between w-125 h-87.5 bg-[#617A66] rounded-[40px] p-8 shadow-lg mt-16 lg:mt-0">
                 <div
-                   className="absolute right-0 top-0 bottom-0 w-[55%] bg-[#362222] rounded-r-[40px]"
+                    className="absolute right-0 top-0 bottom-0 w-[55%] bg-[#362222] rounded-r-[40px]"
                     style={{
                         clipPath: 'polygon(25% 0%, 100% 0%, 100% 100%, 0% 100%, 15% 50%)'
                     }}
@@ -56,8 +56,8 @@ const Ctacard = () => {
                         alt="Happy cat looking over a ledge"
                         width={"400"}
                         height={"400"}
-                        // className="object-contain max-h-full"
-                        
+                    // className="object-contain max-h-full"
+
                     />
                 </div>
 
@@ -67,7 +67,7 @@ const Ctacard = () => {
                         Adopt a<br />cat
                     </h2>
                     <a
-                        href="#meet-cats"
+                        href={"/pets"}
                         className="text-lg font-medium underline underline-offset-8 hover:text-gray-200 transition-colors"
                     >
                         Meet our Cats

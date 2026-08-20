@@ -2,6 +2,7 @@
 
 import Button from "@/components/Button"
 import Image from "next/image"
+import Link from "next/link"
 import { useParams } from "next/navigation"
 import { useEffect, useState } from "react"
 
@@ -50,7 +51,7 @@ const PetDetailPage = () => {
       )}
 
       {!loading && pet && (
-        <div className="mt-4 rounded-lg bg-slate-100 p-6 shadow-md flex gap-4">
+        <div className="mt-4 rounded-lg bg-[#b8ccbd] p-6 shadow-md flex gap-4">
           <div>
             <Image src={pet.image} alt={pet.name} width={400} height={400} />
           </div>
@@ -66,10 +67,12 @@ const PetDetailPage = () => {
           </div>
 
           <div className={'mt-4'}>
+           <Link href={`/adopt`}>
             <Button 
             label="Add to Adopt"
-            className={`text-white ${pet.gender ? 'bg-green-500 hover:bg-green-700' : 'bg-gray-600 hover:bg-gray-700'}`}
+            className={`text-white ${pet.gender ? 'bg-amber-950' : 'bg-gray-600 hover:bg-gray-700'}`}
             />
+           </Link>
           </div>
         </div>
       )}
